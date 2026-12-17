@@ -1,0 +1,380 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kaza Studios | Create Your Memories</title>
+  <meta name="description" content="Personalised photo magnets, acrylic magnets, magnet calendars and custom gifts by Kaza Studios, Vijayawada.">
+
+  <style>
+    :root {
+      --navy: #14213D;
+      --cream: #FFF9F0;
+      --gold: #C9A227;
+      --rose: #D9A6A6;
+      --charcoal: #252525;
+      --white: #FFFFFF;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: var(--cream);
+      color: var(--charcoal);
+      line-height: 1.6;
+    }
+
+    header {
+      background: var(--navy);
+      color: var(--white);
+      padding: 18px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-family: Georgia, serif;
+      font-size: 25px;
+      letter-spacing: 2px;
+      color: var(--gold);
+    }
+
+    nav a {
+      color: var(--white);
+      text-decoration: none;
+      margin-left: 22px;
+      font-size: 14px;
+    }
+
+    .hero {
+      min-height: 570px;
+      padding: 100px 8%;
+      display: flex;
+      align-items: center;
+      background:
+        linear-gradient(90deg, rgba(20,33,61,.96), rgba(20,33,61,.65)),
+        url("https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=1800&q=85") center/cover;
+      color: var(--white);
+    }
+
+    .hero-content {
+      max-width: 650px;
+    }
+
+    .eyebrow {
+      color: var(--gold);
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      font-size: 13px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-family: Georgia, serif;
+      font-size: clamp(42px, 6vw, 70px);
+      line-height: 1.12;
+      margin-bottom: 22px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      max-width: 520px;
+      margin-bottom: 30px;
+      color: #f3eee5;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--navy);
+      padding: 14px 28px;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 4px;
+    }
+
+    section {
+      padding: 75px 8%;
+    }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .section-heading h2 {
+      font-family: Georgia, serif;
+      font-size: 38px;
+      color: var(--navy);
+      margin-bottom: 10px;
+    }
+
+    .section-heading p {
+      color: #666;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .product-card {
+      background: var(--white);
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 5px 20px rgba(0,0,0,.07);
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .product-info {
+      padding: 22px;
+    }
+
+    .product-info h3 {
+      color: var(--navy);
+      font-family: Georgia, serif;
+      font-size: 21px;
+      margin-bottom: 8px;
+    }
+
+    .price {
+      color: #9a7512;
+      font-weight: bold;
+      margin-top: 12px;
+    }
+
+    .about {
+      background: var(--navy);
+      color: var(--white);
+      text-align: center;
+    }
+
+    .about h2 {
+      font-family: Georgia, serif;
+      font-size: 38px;
+      color: var(--gold);
+      margin-bottom: 18px;
+    }
+
+    .about p {
+      max-width: 750px;
+      margin: auto;
+      color: #eee;
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    .contact h2 {
+      font-family: Georgia, serif;
+      font-size: 36px;
+      color: var(--navy);
+      margin-bottom: 15px;
+    }
+
+    footer {
+      background: var(--navy);
+      color: var(--white);
+      padding: 25px 8%;
+      text-align: center;
+      font-size: 14px;
+    }
+
+    .whatsapp {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      background: #25D366;
+      color: white;
+      text-decoration: none;
+      padding: 14px 19px;
+      border-radius: 30px;
+      font-weight: bold;
+      box-shadow: 0 4px 15px rgba(0,0,0,.2);
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      nav a {
+        margin: 0 7px;
+        font-size: 12px;
+      }
+
+      .hero {
+        min-height: 500px;
+        padding: 75px 7%;
+      }
+
+      .products {
+        grid-template-columns: 1fr;
+      }
+
+      section {
+        padding: 55px 7%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">KAZA STUDIOS</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="eyebrow">Personalised Gifts & Memories</div>
+        <h1>Create Your Memories. Make Them Last.</h1>
+        <p>
+          Turn your favourite moments into beautiful keepsakes.
+          Discover personalised photo magnets, acrylic gifts and
+          creative experiences from Kaza Studios.
+        </p>
+        <a class="btn"
+           href="https://wa.me/919121697383?text=Hello%20Kaza%20Studios%2C%20I%20would%20like%20to%20know%20about%20your%20products.">
+          Explore Our Products
+        </a>
+      </div>
+    </section>
+
+    <section id="products">
+      <div class="section-heading">
+        <h2>Our Creations</h2>
+        <p>Little things that make memories last forever.</p>
+      </div>
+
+      <div class="products">
+
+        <article class="product-card">
+          <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=700&q=80"
+               alt="Personalised photo gifts">
+          <div class="product-info">
+            <h3>Premium Photo Magnets</h3>
+            <p>Your favourite photographs transformed into beautiful keepsakes.</p>
+            <div class="price">Starting at ₹149</div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=700&q=80"
+               alt="Creative acrylic gifts">
+          <div class="product-info">
+            <h3>Acrylic Magnets</h3>
+            <p>Elegant acrylic photo magnets made for your special moments.</p>
+            <div class="price">Starting at ₹99</div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=700&q=80"
+               alt="Calendar">
+          <div class="product-info">
+            <h3>Magnet Calendars</h3>
+            <p>Keep your memories and important dates close every day.</p>
+            <div class="price">Custom pricing</div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img src="https://images.unsplash.com/photo-1513201099705-a9746e1e201f?auto=format&fit=crop&w=700&q=80"
+               alt="Custom keychains">
+          <div class="product-info">
+            <h3>Acrylic Keychains</h3>
+            <p>Personalised keychains designed around your ideas.</p>
+            <div class="price">Custom pricing</div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=700&q=80"
+               alt="Personalised music gift">
+          <div class="product-info">
+            <h3>Musical Magnets</h3>
+            <p>A special photo keepsake that brings your favourite song to life.</p>
+            <div class="price">₹999 per piece</div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=700&q=80"
+               alt="Event experience">
+          <div class="product-info">
+            <h3>Live Event Experiences</h3>
+            <p>Bring personalised gifting and live magnet-making to your events.</p>
+            <div class="price">Enquire for packages</div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <h2>About Kaza Studios</h2>
+      <p>
+        Kaza Studios is a creative gifting and personalisation brand
+        based in Vijayawada. We believe every photograph holds a story.
+        Our goal is to turn those stories into beautiful memories
+        that you can keep forever.
+      </p>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2>Let's Create Something Special</h2>
+      <p>Have an idea, a special occasion or a bulk order?</p>
+      <p>We would love to hear from you.</p>
+      <br>
+      <a class="btn"
+         href="https://wa.me/919121697383?text=Hello%20Kaza%20Studios%2C%20I%20have%20an%20enquiry.">
+        Contact Us on WhatsApp
+      </a>
+      <p style="margin-top:20px;">Vijayawada, Andhra Pradesh</p>
+      <p>Instagram: @kazastudiosofficial</p>
+    </section>
+  </main>
+
+  <footer>
+    © 2026 Kaza Studios. All Rights Reserved.
+    <br>
+    Create Your Memories. Make Them Last.
+  </footer>
+
+  <a class="whatsapp"
+     href="https://wa.me/919121697383"
+     target="_blank"
+     rel="noopener">
+    WhatsApp
+  </a>
+
+</body>
+</html>
