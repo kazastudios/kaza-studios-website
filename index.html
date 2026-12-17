@@ -244,30 +244,69 @@
 }
 
 .business-content {
-  max-width: 750px;
-  margin: auto;
-  padding: 40px;
-  background: #ffffff;
-  border-radius: 12px;
-  box-shadow: 0 5px 20px rgba(0,0,0,.07);
+    max-width: 850px;
+    margin: 20px auto;
+    padding: 18px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.06);
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    text-align: left;
+}
+
+.business-image {
+    flex: 0 0 35%;
+}
+
+.business-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.business-info {
+    flex: 1;
 }
 
 .business-content h3 {
-  color: #14213D;
-  font-size: 28px;
-  margin-bottom: 15px;
+    color: #14213D;
+    font-size: 22px;
+    margin-bottom: 12px;
 }
 
 .business-content ul {
-  display: inline-block;
-  text-align: left;
-  line-height: 2;
+    padding-left: 20px;
+    text-align: left;
+    line-height: 1.7;
 }
 
 .business-note {
-  color: #9a7512;
-  font-weight: bold;
-  margin: 20px 0;
+    color: #9a7512;
+    font-weight: bold;
+    margin: 12px 0;
+}
+
+@media (max-width: 768px) {
+    .business-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .business-image {
+        width: 100%;
+    }
+}
+    @media (max-width: 768px) {
+    .business-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .business-image {
+        width: 100%;
+    }
 }
   
   </style>
@@ -380,17 +419,21 @@
     <p>Turn your brand into something people see every day.</p>
   </div>
 
-  <div class="business-content">
+ <div class="business-content">
+
+  <div class="business-image">
     <img
-  src="Kaza%20Studios%20Promotional%20Magnets%20Poster.png"
-  alt="Kaza Studios Business Promotional Magnets"
-  style="width:100%; max-width:550px; height:auto; border-radius:12px; margin:20px auto;"
->
+      src="Kaza%20Studios%20Promotional%20Magnets%20Poster.png"
+      alt="Kaza Studios Business Promotional Magnets">
+  </div>
+
+  <div class="business-info">
     <h3>Business & Corporate Promotional Magnets</h3>
+
     <p>
-      Make your brand memorable with customised promotional magnets.
-      Perfect for businesses, shops, offices, corporate gifting
-      and marketing campaigns.
+      Make your brand memorable with customised promotional
+      magnets. Perfect for businesses, shops, offices,
+      restaurants and corporate gifting.
     </p>
 
     <ul>
@@ -406,9 +449,11 @@
 
     <a class="btn"
        href="https://wa.me/919121697383?text=Hello%20Kaza%20Studios%2C%20I%20am%20interested%20in%20business%20promotional%20magnets.">
-      Get a Business Quote
+       Get a Business Quote
     </a>
   </div>
+
+</div>
 </section>
     
     <section class="about" id="about">
